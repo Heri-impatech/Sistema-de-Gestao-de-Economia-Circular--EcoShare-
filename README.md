@@ -95,6 +95,4 @@ O sistema registra:
 - descrição da manutenção
 - impacto na disponibilidade do item
 
----
 
-# Estrutura do Projeto
